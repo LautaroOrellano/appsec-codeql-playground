@@ -1,3 +1,16 @@
+# CodeQL Database (huge files, don't commit)
 db-java/
+_local_queries_run/
+
+# CodeQL Results
 *.sarif
 *.bqrs
+*.csv
+
+# Java compiled files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.swp
